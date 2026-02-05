@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+.container {
+    width: 1140px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: cadetblue;
+    height: 50px;
+    align-items: center;
+    font-size: 30px;
+    padding: 0 5vw;
+}
+
+body {
+    background-color: rgba(101, 255, 204, 0.582);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    width: 510px;
+    text-align: center;
+}
+
+.divh1 {
+    display: flex;
+    justify-content: center;
+    flex: 1;
+}
+
+.par {
+    width: 425px;
+}
+
+.what-we-do {
+    padding: 60px;
+    background-color: aquamarine;
+}
+.cards {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    gap: 10px
+}
+
+.card {
+    width: 359px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.footer {
+    background-color: cadetblue;
+    color: white;
+    padding: 40px;
+    margin-top: 60px;
+}
+
+.footer-top {
+    width: 495px;
+    margin-bottom: 40px;
+}
+
+.footer-bottom h4 {
+    width: 340px;
+    margin-bottom: 15px;
+}
+
+.contacts-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.contacts-info {
+    width: 45%;
+}
+
+.contacts-form {
+    width: 45%;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.contacts-maps {
+    margin-top: 50px;
+    width: 100%;
+}
